@@ -1,0 +1,29 @@
+# Local dependencies and Sass sources
+node_modules/
+stylesheets/
+
+# Editor and operating system files
+.claude/
+.vs/
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# Generated maps and build artifacts
+css/*.css.map
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+.sass-cache/

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./img/logo/edu_logo.png" type="image/png">
+    <title>臺北市114學年度公立國民小學｜教師聯合甄選 - 管理者登入</title>
+    <meta name="keywords" content="臺北市114學年度公立國民小學教師聯合甄選">
+    <meta name="keywords" content="公立國小教師報名, 教師徵選">
+    <meta name="keywords" content="臺北市114學年度, 公立國民小學, 教師聯合甄選, 教師報名, 教師資格, 考試公告">
+    <meta name="description" content="臺北市114學年度公立國民小學教師聯合甄選完整資訊，包含報名時間、考試科目與結果公告，快速掌握考試動態。">
+    <meta property="og:title" content="臺北市114學年度教師聯合甄選｜完整報名與考試資訊">
+    <meta property="og:description" content="查詢臺北市114學年度公立國民小學教師聯合甄選的報名資格、流程、考試日期及結果公告，掌握第一手資訊，快速完成報名。">
+    <meta property="og:url" content="http://211.20.19.15:8089/Home/Index_Ann">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www-ws.gov.taipei/001/Upload/342/sites/pagebackimage/44efc513-44c2-4cb5-b283-cd0ace70d075.png">
+
+    <link rel="stylesheet" href="css/all.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=chevron_right" />
+</head>
+<body class="bg-success-100">
+    <header id="header" class="header "></header>
+    <main>
+        <section class="mt-23">
+            <div class="container">
+                <div class="row py-md-19 pb-19 flex-column-reverse flex-lg-row">
+                  <div class="d-flex flex-column align-items-center col-lg-6 d-none d-lg-block">
+                    <a href="./index.html" class="d-block" aria-label="專業教師的起點|教師聯合甄選.">
+                      <img src="./img/banner/login-banner.svg" alt="">
+                    </a>
+                  </div>
+                  
+                    <section class="col-lg-5">
+                      <ul class="tabNav">
+                        <li class="btnTopRounded btn-success-200 current col" tabindex="1" aria-selected="true" aria-label="顯示管理者登入畫面" role="button" id="admin-login">管理者登入
+                        </li>
+                    </ul>                    
+                        <div class="tabContent">
+                            <div class="list current">
+                                <form class="gap-18 d-flex flex-column " action="/login" method="POST">
+                                  <div class="gap-10 d-flex flex-column align-items-start">
+                                    <div class="gap-6 d-flex flex-column align-items-start w-100">
+                                      <label for="admin_email">帳號<span class="text-special-100">*</span></label>
+                                      <input type="text" id="admin_email" name="admin_email" required  class="form-control" placeholder="請輸入電子郵件" />
+                                    </div>
+                                    <div class="gap-6 d-flex flex-column align-items-start position-relative w-100">
+                                      <label for="admin_password">密碼<span class="text-special-100">*</span></label>
+                                      <input type="password" id="admin_password" name="admin_password" required class="form-control" placeholder="請輸入密碼" />
+                                      <!-- 眼睛圖示 -->
+                                      <button type="button" class="btn position-absolute toggle-password" data-target="admin_password" style="top: 70%; right: 10px; transform: translateY(-50%);" aria-label="顯示密碼">
+                                          <i class="bi bi-eye-slash"></i>
+                                      </button>
+                                  </div>                                  
+                                    <div class="gap-6 d-flex flex-column align-items-start w-100">
+                                      <label for="captcha-input">驗證碼<span class="text-special-100">*</span></label>
+                                      <div class="d-flex align-items-center justify-content-between">
+                                        <input type="text" id="captcha-input" name="captcha" required  class="form-control w-50" placeholder="請輸入驗證碼" aria-describedby="captcha-description" />
+                                        <div id="captcha-description" class="visually-hidden">請輸入圖片中顯示的驗證碼，驗證碼不區分大小寫。</div>
+                                        <div class="d-flex flex-column align-items-end flex-md-row align-items-md-center">
+                                        <!-- 驗證碼圖片 -->
+                                       <img id="captcha-image" src="https://via.placeholder.com/100x40?text=ABC123" alt="驗證碼" />
+                                       <!-- 重新產生驗證碼按鈕 -->
+                                       <button type="button" id="refresh-captcha" class="btnOutline btn-primary-100 ms-2 text-primary-100" aria-label="點擊重新產生驗證碼">重新整理</button>
+                                        </div>
+                                      </div>
+                                      
+                                    </div>
+                                  </div>
+                                  <div class="gap-8 d-flex flex-column align-items-start">
+                                    <button type="submit" class="btnSquare btnSuccess-400 w-100">立即登入<i class="bi bi-arrow-right"></i></button>
+                                      <div class="w-100 d-flex justify-content-between align-items-center">
+                                        <p class="text-start">不是管理者嗎? <a href="./login.html" class="text-primary-100 text-decoration-underline">前往一般登入</a></p>
+                                        <a href="#" class="text-gray-300">忘記密碼？</a>
+                                      </div>
+                                  </div>
+                                </form>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+    </main>
+
+  
+    <footer id="footer" class="footer"></footer>
+
+    <!-- jQuery 3.6.4 -->
+     <script src="js/vendor/jquery.min.js"></script>
+    <!-- Bootstrap 5 -->
+    <script src="js/vendor/bootstrap.bundle.min.js"></script>
+
+    <!-- 載入表頭表尾 -->
+    <script>
+        $(function(){
+            $("#header").load("./layout/header.html");
+            $("#footer").load("./layout/footer.html");
+        });
+    </script>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
